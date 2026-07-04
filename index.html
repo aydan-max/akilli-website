@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akilli Schoonmaakdiensten | Zakelijke schoonmaak in regio Amersfoort &amp; Utrecht</title>
+<meta name="description" content="Zakelijke schoonmaak voor VvE's, kantoren en opleveringen in regio Amersfoort en Utrecht. Offerte binnen 24 uur, geen opzegtermijn, spoedschoonmaak 24/7 — binnen 60 minuten op locatie.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0E2433;--ink-2:#16394F;--paper:#F5F9FA;--wit:#FFFFFF;--fris:#1590A8;--fris-donker:#0E6B7E;--spoed:#FFC61A;--lijn:#DAE5EA;--tekst:#3A4C57;--radius:14px}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{font-family:'Instrument Sans',system-ui,sans-serif;color:var(--tekst);background:var(--wit);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Archivo',sans-serif;color:var(--ink);line-height:1.12;letter-spacing:-0.015em}
+h1{font-size:clamp(2.1rem,5vw,3.4rem);font-weight:800}
+h2{font-size:clamp(1.6rem,3.4vw,2.3rem);font-weight:800}
+h3{font-size:1.15rem;font-weight:700}
+p{max-width:62ch}
+a{color:var(--fris-donker)}
+img{max-width:100%}
+.container{max-width:1120px;margin:0 auto;padding:0 24px}
+.eyebrow{font-family:'Archivo',sans-serif;font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--fris-donker);display:inline-block;margin-bottom:14px}
+section{padding:88px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:'Archivo',sans-serif;font-weight:700;font-size:1rem;padding:15px 28px;border-radius:999px;text-decoration:none;transition:transform .15s ease, box-shadow .15s ease;border:2px solid transparent;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--fris);outline-offset:3px}
+.btn-primair{background:var(--ink);color:var(--wit)}
+.btn-primair:hover{box-shadow:0 10px 24px rgba(14,36,51,.25)}
+.btn-omlijnd{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn-spoed{background:var(--spoed);color:var(--ink)}
+.btn-spoed:hover{box-shadow:0 10px 24px rgba(255,198,26,.4)}
+.btn-wit{background:var(--wit);color:var(--ink)}
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--lijn)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{font-family:'Archivo',sans-serif;font-weight:800;font-size:1.22rem;color:var(--ink);text-decoration:none;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
+.logo-mark{width:34px;height:34px;border-radius:9px;background:var(--ink);display:grid;place-items:center;color:var(--wit);font-size:1rem;flex:none}
+.nav-links{display:flex;gap:28px;list-style:none;align-items:center}
+.nav-links a{color:var(--tekst);text-decoration:none;font-weight:500;font-size:.95rem}
+.nav-links a:hover{color:var(--ink)}
+.nav-cta{display:flex;gap:12px;align-items:center}
+.nav-tel{font-family:'Archivo',sans-serif;font-weight:700;color:var(--ink);text-decoration:none;font-size:.95rem}
+.nav .btn{padding:11px 20px;font-size:.9rem}
+@media(max-width:880px){.nav-links{display:none}.nav-tel{display:none}}
+.hero{background:linear-gradient(115deg, var(--paper) 0%, var(--paper) 58%, #E8F3F5 58.2%, #EEF6F7 100%);padding:96px 0 80px}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+@media(max-width:880px){.hero-grid{grid-template-columns:1fr}}
+.hero h1 .accent{color:var(--fris-donker)}
+.hero p.sub{font-size:1.18rem;margin:22px 0 30px;color:var(--tekst)}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
+.chip{display:inline-flex;align-items:center;gap:8px;background:var(--wit);border:1px solid var(--lijn);border-radius:999px;padding:8px 16px;font-size:.87rem;font-weight:600;color:var(--ink)}
+.chip svg{flex:none}
+.hero-kaart{background:var(--ink);color:#CBDCE4;border-radius:20px;padding:34px 30px;box-shadow:0 24px 60px rgba(14,36,51,.28)}
+.hero-kaart h3{color:var(--wit);margin-bottom:18px;text-transform:uppercase;letter-spacing:.08em;font-size:.82rem}
+.stap-rij{display:flex;gap:14px;align-items:flex-start;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.09)}
+.stap-rij:last-child{border-bottom:none}
+.stap-nr{font-family:'Archivo',sans-serif;font-weight:800;color:var(--spoed);font-size:.95rem;flex:none;width:26px}
+.stap-rij b{color:var(--wit);display:block;font-weight:600;font-size:.97rem}
+.stap-rij span{font-size:.87rem}
+.spoedband{background:var(--spoed);clip-path:polygon(0 8%, 100% 0, 100% 92%, 0 100%);padding:44px 0}
+.spoed-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.spoed-inner h2{font-size:clamp(1.25rem,2.6vw,1.7rem);color:var(--ink)}
+.spoed-inner p{color:#5C4A00;font-weight:500;margin-top:4px}
+.spoedband .btn{background:var(--ink);color:var(--wit)}
+.diensten{background:var(--wit)}
+.kaarten{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+@media(max-width:880px){.kaarten{grid-template-columns:1fr}}
+.kaart{background:var(--paper);border:1px solid var(--lijn);border-radius:var(--radius);padding:30px 26px;transition:transform .15s ease, box-shadow .15s ease}
+.kaart:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(14,36,51,.1)}
+.kaart .icoon{width:46px;height:46px;border-radius:12px;background:var(--ink);color:var(--wit);display:grid;place-items:center;margin-bottom:18px}
+.kaart h3{margin-bottom:10px}
+.kaart p{font-size:.95rem}
+.kaart ul{list-style:none;margin-top:14px}
+.kaart li{font-size:.92rem;padding:5px 0 5px 24px;position:relative}
+.kaart li::before{content:"✓";position:absolute;left:0;color:var(--fris-donker);font-weight:700}
+.extra-diensten{margin-top:34px;display:flex;gap:10px;flex-wrap:wrap}
+.extra-diensten .chip{background:var(--paper)}
+.waarom{background:var(--ink);clip-path:polygon(0 0, 100% 3%, 100% 100%, 0 97%);padding:110px 0}
+.waarom .eyebrow{color:var(--spoed)}
+.waarom h2{color:var(--wit)}
+.waarom > .container > p{color:#B9CCD6;margin-top:16px;font-size:1.08rem}
+.usp-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;margin-top:48px;border-radius:var(--radius);overflow:hidden}
+@media(max-width:760px){.usp-grid{grid-template-columns:1fr}}
+.usp{background:var(--ink-2);padding:30px 28px}
+.usp h3{color:var(--wit);display:flex;align-items:center;gap:12px;margin-bottom:10px;font-size:1.05rem}
+.usp h3 .dot{width:10px;height:10px;border-radius:50%;background:var(--spoed);flex:none}
+.usp p{color:#B9CCD6;font-size:.95rem}
+.werkwijze{background:var(--paper)}
+.tijdlijn{margin-top:48px;display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+@media(max-width:960px){.tijdlijn{grid-template-columns:1fr;max-width:520px}}
+.fase{background:var(--wit);border:1px solid var(--lijn);border-radius:var(--radius);padding:24px 20px;position:relative}
+.fase .nr{font-family:'Archivo',sans-serif;font-weight:800;font-size:.8rem;color:var(--wit);background:var(--fris-donker);width:30px;height:30px;border-radius:50%;display:grid;place-items:center;margin-bottom:14px}
+.fase h3{font-size:.98rem;margin-bottom:6px}
+.fase p{font-size:.87rem}
+.werkwijze-noot{margin-top:36px;background:var(--wit);border:2px solid var(--spoed);border-radius:var(--radius);padding:20px 26px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.werkwijze-noot b{color:var(--ink);font-family:'Archivo',sans-serif}
+.zekerheid{background:var(--wit);padding:64px 0}
+.zeker-grid{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+.zeker{border:1px solid var(--lijn);border-radius:999px;padding:12px 24px;font-family:'Archivo',sans-serif;font-weight:700;color:var(--ink);font-size:.92rem;display:inline-flex;align-items:center;gap:10px}
+.zeker .dot{width:9px;height:9px;border-radius:50%;background:var(--fris-donker)}
+.offerte{background:var(--paper)}
+.offerte-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start;margin-top:10px}
+@media(max-width:880px){.offerte-grid{grid-template-columns:1fr}}
+.offerte-info h2{margin-bottom:16px}
+.offerte-info p{margin-bottom:22px}
+.contact-rij{display:flex;align-items:center;gap:14px;padding:14px 0;border-top:1px solid var(--lijn)}
+.contact-rij:last-of-type{border-bottom:1px solid var(--lijn)}
+.contact-rij b{color:var(--ink);font-family:'Archivo',sans-serif;font-size:.95rem}
+.contact-rij span{font-size:.92rem}
+.formulier{background:var(--wit);border:1px solid var(--lijn);border-radius:20px;padding:36px 32px;box-shadow:0 18px 50px rgba(14,36,51,.08)}
+.formulier h3{margin-bottom:6px}
+.formulier .sub{font-size:.92rem;margin-bottom:24px}
+.veld{margin-bottom:18px}
+.veld label{display:block;font-weight:600;color:var(--ink);font-size:.9rem;margin-bottom:7px}
+.veld input,.veld select,.veld textarea{width:100%;padding:13px 15px;border:1.5px solid var(--lijn);border-radius:10px;font-family:inherit;font-size:.97rem;color:var(--ink);background:var(--wit)}
+.veld input:focus,.veld select:focus,.veld textarea:focus{outline:3px solid rgba(21,144,168,.25);border-color:var(--fris)}
+.veld-rij{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:560px){.veld-rij{grid-template-columns:1fr}}
+.formulier .btn{width:100%;justify-content:center;margin-top:6px}
+.formulier .privacy{font-size:.8rem;margin-top:14px;text-align:center;color:#7C8B94}
+footer{background:var(--ink);color:#9FB6C2;padding:56px 0 34px}
+.footer-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;margin-bottom:36px}
+footer .logo{color:var(--wit)}
+footer .logo-mark{background:var(--spoed);color:var(--ink)}
+footer a{color:#CBDCE4;text-decoration:none}
+footer a:hover{color:var(--wit)}
+footer ul{list-style:none;display:flex;gap:22px;flex-wrap:wrap}
+.footer-onder{border-top:1px solid rgba(255,255,255,.12);padding-top:22px;font-size:.85rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+</style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="logo" href="#top"><span class="logo-mark">A</span>Akilli Schoonmaakdiensten</a>
+    <ul class="nav-links">
+      <li><a href="#diensten">Diensten</a></li>
+      <li><a href="#waarom">Waarom wij</a></li>
+      <li><a href="#werkwijze">Werkwijze</a></li>
+      <li><a href="#offerte">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="nav-tel" href="tel:+31638174666">06 38 17 46 66</a>
+      <a class="btn btn-primair" href="#offerte">Offerte aanvragen</a>
+    </div>
+  </div>
+</header>
+<section class="hero" id="top">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Zakelijke schoonmaak · Regio Amersfoort &amp; Utrecht</span>
+      <h1>Wij maken niet alleen schoon.<br><span class="accent">Wij ontzorgen u.</span></h1>
+      <p class="sub">Schoonmaakpartner voor VvE's, kantoren en opleveringen. Eén vast aanspreekpunt, korte lijnen en een offerte binnen 24 uur — zonder opzegtermijn, want vertrouwen verdien je elke week opnieuw.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primair" href="#offerte">Vrijblijvende offerte aanvragen</a>
+        <a class="btn btn-omlijnd" href="https://wa.me/31638174666?text=Hallo%2C%20ik%20heb%20een%20vraag%20over%20zakelijke%20schoonmaak." target="_blank" rel="noopener">App direct via WhatsApp</a>
+      </div>
+      <div class="hero-chips">
+        <span class="chip">⏱ Offerte binnen 24 uur</span>
+        <span class="chip">📄 Geen opzegtermijn</span>
+        <span class="chip">🚨 Spoed? Binnen 60 min. op locatie</span>
+        <span class="chip">✔ VCA · SVH · SVS</span>
+      </div>
+    </div>
+    <aside class="hero-kaart" aria-label="Zo snel schakelen wij">
+      <h3>Zo snel schakelen wij</h3>
+      <div class="stap-rij"><span class="stap-nr">1</span><div><b>U doet een aanvraag</b><span>Via formulier, telefoon of WhatsApp</span></div></div>
+      <div class="stap-rij"><span class="stap-nr">2</span><div><b>Reactie binnen 1 uur</b><span>Telefonische kennismaking op werkdagen</span></div></div>
+      <div class="stap-rij"><span class="stap-nr">3</span><div><b>Locatiebezichtiging</b><span>Wij komen kijken en denken mee</span></div></div>
+      <div class="stap-rij"><span class="stap-nr">4</span><div><b>Offerte binnen 24 uur</b><span>Helder, op maat en vrijblijvend</span></div></div>
+    </aside>
+  </div>
+</section>
+<div class="spoedband">
+  <div class="container spoed-inner">
+    <div>
+      <h2>Spoedschoonmaak nodig? 24/7 bereikbaar.</h2>
+      <p>Wateroverlast, calamiteit of een oplevering die vandaag klaar moet: binnen 60 minuten op locatie.</p>
+    </div>
+    <a class="btn" href="tel:+31638174666">Bel direct: 06 38 17 46 66</a>
+  </div>
+</div>
+<section class="diensten" id="diensten">
+  <div class="container">
+    <span class="eyebrow">Onze diensten</span>
+    <h2>Specialist in drie werelden</h2>
+    <div class="kaarten">
+      <article class="kaart">
+        <div class="icoon" aria-hidden="true">🏢</div>
+        <h3>VvE-schoonmaak</h3>
+        <p>Schone portieken, trappenhuizen en algemene ruimtes — zichtbaar resultaat waar bewoners en bestuur op kunnen rekenen.</p>
+        <ul>
+          <li>Vast schoonmaakschema</li>
+          <li>Periodieke kwaliteitscontroles</li>
+          <li>Eén aanspreekpunt voor het bestuur</li>
+        </ul>
+      </article>
+      <article class="kaart">
+        <div class="icoon" aria-hidden="true">💼</div>
+        <h3>Kantoorschoonmaak</h3>
+        <p>Een fris kantoor werkt prettiger én maakt indruk op uw klanten. Van dagelijkse schoonmaak tot periodieke dieptereiniging.</p>
+        <ul>
+          <li>Ook praktijken &amp; bedrijfsverzamelgebouwen</li>
+          <li>Flexibel: buiten uw kantoortijden</li>
+          <li>Glasbewassing &amp; vloeronderhoud</li>
+        </ul>
+      </article>
+      <article class="kaart">
+        <div class="icoon" aria-hidden="true">🔑</div>
+        <h3>Opleverschoonmaak</h3>
+        <p>Voor makelaars en bouwbedrijven: een pand dat er bezemschoon en presentabel bij staat — precies op de afgesproken datum.</p>
+        <ul>
+          <li>Strakke planning, geen verrassingen</li>
+          <li>Ook op korte termijn inzetbaar</li>
+          <li>Spoed? Binnen 60 minuten ter plaatse</li>
+        </ul>
+      </article>
+    </div>
+    <div class="extra-diensten">
+      <span class="chip">Glasbewassing</span>
+      <span class="chip">Periodieke dieptereiniging</span>
+      <span class="chip">Vloeronderhoud</span>
+      <span class="chip">Praktijken (huisarts, tandarts, fysio)</span>
+      <span class="chip">Horeca &amp; winkels</span>
+      <span class="chip">Spoedschoonmaak 24/7</span>
+    </div>
+  </div>
+</section>
+<section class="waarom" id="waarom">
+  <div class="container">
+    <span class="eyebrow">Waarom overstappen?</span>
+    <h2>"Schoonmaak is toch overal hetzelfde?"</h2>
+    <p>Dat horen we vaker. Het verschil zit niet in de mop of de stofzuiger — het zit in bereikbaarheid, betrokkenheid en de vraag of iemand écht verantwoordelijkheid neemt voor uw pand. Daar maken wij het verschil.</p>
+    <div class="usp-grid">
+      <div class="usp"><h3><span class="dot"></span>Korte lijnen, vast aanspreekpunt</h3><p>Geen callcenter of ticketsysteem. U appt of belt rechtstreeks met de eigenaar en krijgt binnen één uur reactie.</p></div>
+      <div class="usp"><h3><span class="dot"></span>Geen opzegtermijn</h3><p>Wij binden u niet met contracten, maar met resultaat. Niet tevreden? Dan mag u per direct stoppen. Dat durven wij aan.</p></div>
+      <div class="usp"><h3><span class="dot"></span>Eigen, goed begeleid personeel</h3><p>Onze mensen krijgen aandacht, begeleiding en waardering. Dat ziet u terug: vaste gezichten die uw pand kennen.</p></div>
+      <div class="usp"><h3><span class="dot"></span>Flexibel wanneer het nodig is</h3><p>Extra beurt vóór een belangrijk bezoek? Ander tijdstip? Calamiteit? Wij schakelen — 24/7 bereikbaar voor spoed.</p></div>
+    </div>
+  </div>
+</section>
+<section class="werkwijze" id="werkwijze">
+  <div class="container">
+    <span class="eyebrow">Onze werkwijze</span>
+    <h2>Van aanvraag tot glans in vijf stappen</h2>
+    <div class="tijdlijn">
+      <div class="fase"><span class="nr">1</span><h3>Aanvraag &amp; kennismaking</h3><p>U ontvangt binnen 1 uur telefonisch contact.</p></div>
+      <div class="fase"><span class="nr">2</span><h3>Locatiebezichtiging</h3><p>We bekijken uw pand en uw wensen ter plekke.</p></div>
+      <div class="fase"><span class="nr">3</span><h3>Offerte binnen 24 uur</h3><p>Helder en op maat — geen kleine lettertjes.</p></div>
+      <div class="fase"><span class="nr">4</span><h3>Inwerken &amp; start</h3><p>Ons team wordt zorgvuldig ingewerkt op uw locatie.</p></div>
+      <div class="fase"><span class="nr">5</span><h3>Kwaliteitscontroles</h3><p>Periodieke controles houden het niveau hoog.</p></div>
+    </div>
+    <div class="werkwijze-noot"><b>💡 Goed om te weten:</b><span>Alles op offertebasis, afgestemd op uw pand. Alleen spoedschoonmaak werkt met een uurtarief en voorrijkosten — die hoort u vooraf.</span></div>
+  </div>
+</section>
+<section class="zekerheid" aria-label="Certificeringen en zekerheden">
+  <div class="container">
+    <div class="zeker-grid">
+      <span class="zeker"><span class="dot"></span>VCA-gecertificeerd</span>
+      <span class="zeker"><span class="dot"></span>SVH</span>
+      <span class="zeker"><span class="dot"></span>SVS-vakopleiding</span>
+      <span class="zeker"><span class="dot"></span>Verzekerd voor bedrijfsaansprakelijkheid</span>
+      <span class="zeker"><span class="dot"></span>Eigen personeel</span>
+    </div>
+  </div>
+</section>
+<section class="offerte" id="offerte">
+  <div class="container offerte-grid">
+    <div class="offerte-info">
+      <span class="eyebrow">Vrijblijvende offerte</span>
+      <h2>Binnen 24 uur een offerte op maat</h2>
+      <p>Vul het formulier in en u hoort binnen één uur van ons (op werkdagen). Liever direct contact? Bel of app gerust.</p>
+      <div class="contact-rij"><b>Telefoon / WhatsApp</b><span><a href="tel:+31638174666">06 38 17 46 66</a> — 24/7 bereikbaar voor spoed</span></div>
+      <div class="contact-rij"><b>Uw aanspreekpunt</b><span>Murat Akilli, eigenaar</span></div>
+      <div class="contact-rij"><b>Werkgebied</b><span>Amersfoort, regio Utrecht en omstreken</span></div>
+    </div>
+    <form class="formulier" id="offerteFormulier">
+      <h3>Offerte aanvragen</h3>
+      <p class="sub">Duurt nog geen minuut — u ontvangt de offerte binnen 24 uur na de bezichtiging.</p>
+      <div class="veld-rij">
+        <div class="veld"><label for="naam">Uw naam</label><input type="text" id="naam" name="naam" required autocomplete="name"></div>
+        <div class="veld"><label for="bedrijf">Bedrijf of VvE</label><input type="text" id="bedrijf" name="bedrijf" autocomplete="organization"></div>
+      </div>
+      <div class="veld">
+        <label for="type">Type schoonmaak</label>
+        <select id="type" name="type">
+          <option>Kantoorschoonmaak</option>
+          <option>VvE / trappenhuis</option>
+          <option>Opleverschoonmaak</option>
+          <option>Spoedschoonmaak</option>
+          <option>Glasbewassing / vloeronderhoud</option>
+          <option>Anders</option>
+        </select>
+      </div>
+      <div class="veld-rij">
+        <div class="veld"><label for="tel">Telefoonnummer</label><input type="tel" id="tel" name="tel" required autocomplete="tel"></div>
+        <div class="veld"><label for="plaats">Plaats van het pand</label><input type="text" id="plaats" name="plaats" autocomplete="address-level2"></div>
+      </div>
+      <div class="veld"><label for="bericht">Korte toelichting (optioneel)</label><textarea id="bericht" name="bericht" rows="3" placeholder="Bijv. kantoor van 400 m², 2x per week schoonmaak gewenst"></textarea></div>
+      <button type="submit" class="btn btn-spoed">Verstuur aanvraag via WhatsApp →</button>
+      <p class="privacy">Uw aanvraag opent in WhatsApp — u verstuurt hem zelf. Uw gegevens worden nergens anders voor gebruikt.</p>
+    </form>
+  </div>
+</section>
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <a class="logo" href="#top"><span class="logo-mark">A</span>Akilli Schoonmaakdiensten</a>
+      <ul>
+        <li><a href="#diensten">Diensten</a></li>
+        <li><a href="#waarom">Waarom wij</a></li>
+        <li><a href="#werkwijze">Werkwijze</a></li>
+        <li><a href="#offerte">Offerte aanvragen</a></li>
+      </ul>
+    </div>
+    <div class="footer-onder">
+      <span>© 2026 Akilli Schoonmaakdiensten · Regio Amersfoort &amp; Utrecht</span>
+      <span>Spoed? 24/7: <a href="tel:+31638174666">06 38 17 46 66</a></span>
+    </div>
+  </div>
+</footer>
+<script>
+document.getElementById('offerteFormulier').addEventListener('submit', function(e){
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  const regels = [
+    'Nieuwe offerteaanvraag via de website',
+    '',
+    'Naam: ' + v('naam'),
+    'Bedrijf/VvE: ' + (v('bedrijf') || '-'),
+    'Type: ' + v('type'),
+    'Telefoon: ' + v('tel'),
+    'Plaats pand: ' + (v('plaats') || '-'),
+    'Toelichting: ' + (v('bericht') || '-')
+  ];
+  const url = 'https://wa.me/31638174666?text=' + encodeURIComponent(regels.join('\n'));
+  window.open(url, '_blank', 'noopener');
+});
+</script>
+</body>
+</html>
